@@ -1,2 +1,6 @@
 *.json
 *.jpg
+__pycache__/
+.venv/
+YOLO/local_eval/
+YOLO/cadot.local.yaml
